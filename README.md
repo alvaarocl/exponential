@@ -1,6 +1,6 @@
 # Álvaro Carpintero
 
-I study Computer Engineering at Universidad Carlos III de Madrid and build software with friends. My current work focuses on Open2Agents, Knode and haaarness: agentic commerce, shared memory for AI agents, and a workspace for working with coding agents.
+I study Computer Engineering at Universidad Carlos III de Madrid and build software. My current work focuses on Open2Agents, Knode and haaarness: agentic commerce, shared memory for AI agents, and a workspace for working with coding agents.
 
 These are team projects with shared responsibilities across the product. I present them as things we built together, rather than claiming sole ownership of individual components.
 
