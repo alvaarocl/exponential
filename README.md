@@ -37,7 +37,7 @@ Product technologies: Rust, Swift/SwiftUI, SQLite and MCP.
 
 - [Demo video (40 s)](https://youtu.be/j2bUWb-vmKg)
 - [Product](https://knode.md)
-- [Public source](https://github.com/knodemd/knode). The first release is not out yet and we are working to ship it as soon as possible; meanwhile it builds on a Mac: [how to try it](DEMO_GUIDE.md#try-it-from-source-mac)
+- [Public source](https://github.com/knodemd/knode). The first release is not out yet and we are working to ship it as soon as possible; meanwhile it builds on a Mac: [how to try it](https://github.com/alvaarocl/exponential/blob/main/DEMO_GUIDE.md#try-it-from-source-mac)
 
 ### haaarness - laaabs.
 
