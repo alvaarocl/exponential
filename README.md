@@ -45,7 +45,7 @@ Product technologies: Rust, Swift/SwiftUI, SQLite and MCP.
 
 The walkthrough shows how the work is organised: switching projects, split terminals, a built-in browser preview, launching Claude Code on a task, reviewing its diff, and pairing the iPhone app to follow the agent from the phone.
 
-Product technologies: Rust daemon, native Swift Mac app and SwiftUI iPhone app. We are about to launch it publicly, with a signed Mac app; it may already be out when you read this. Until then the repository is private: early read access and a live walkthrough are available on request.
+Product technologies: Rust daemon, native Swift Mac app and SwiftUI iPhone app. We are about to launch it publicly, with a signed Mac app to download from [laaabs.com](https://laaabs.com) and the code on [GitHub](https://github.com/bylaaabs/haaarness); it may already be out when you read this. Until then the repository is private: early read access and a live walkthrough are available on request.
 
 - [Demo video (75 s)](https://youtu.be/YvYem_iABFg)
 - [laaabs.](https://laaabs.com)
