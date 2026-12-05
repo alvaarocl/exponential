@@ -6,18 +6,19 @@ These are team projects with shared responsibilities across the product. I prese
 
 ## What I am looking for
 
-A paid software engineering internship or a part-time role, approximately half-time alongside my studies, in Madrid or remotely.
+I am interested in both Launchpad opportunities in Spain and the Fellowship in the United States. While studying Computer Engineering at UC3M, I am looking for a paid internship or a part-time software engineering role in Madrid or remotely. I am also interested in relocating to the US through the Fellowship, even before completing my degree, and would like to explore eligibility and timing with the team.
 
 ## Selected projects
 
 ### Open2Agents
 
-**Team co-founder.** Our team won Start Camp 2026 with Open2Agents; I worked on the demo and pitch.
+**Team co-founder.** I work across product definition and technical implementation: identifying the sectors and use cases we should focus on, understanding what people ask for, defining how the product works, and building the technical demo that demonstrates the purchase flow end to end. Our team won Start Camp 2026, where I also worked on the demo and pitch.
 
-We help ecommerce sites distinguish people, scrapers and shopping agents. The demonstration store shows a purchase flow that asks the person for confirmation through their agent and records the result in a verifiable evidence chain. It uses fictional products and test keys; no money is charged.
+Open2Agents helps ecommerce stores reduce unintended purchases by shopping agents. In the demonstration store, a normal “buy this” request triggers a confirmation step from the store integration, even without asking the agent to double-check in the prompt. The result is recorded in a verifiable evidence chain. The demo uses fictional products and test keys; no money is charged.
 
 Product technologies: TypeScript, Cloudflare Workers, MCP and signed purchase mandates.
 
+- [Demo video (1 min)](https://youtu.be/p_79u4_8HpU)
 - [Product](https://open2agents.com)
 - [Try the demo store](https://tienda.open2agents.com)
 - [Demo activity and purchase evidence](https://tienda.open2agents.com/open2agents)
@@ -32,6 +33,7 @@ A decision saved through one connection can be retrieved through another, instea
 
 Product technologies: Rust, Swift/SwiftUI, SQLite and MCP.
 
+- [Demo video (40 s)](https://youtu.be/j2bUWb-vmKg)
 - [Product and installation information](https://knode.md)
 - [Public source](https://github.com/knodemd/knode)
 
@@ -39,10 +41,11 @@ Product technologies: Rust, Swift/SwiftUI, SQLite and MCP.
 
 **Team co-builder.** A workspace for coding agents organised by projects, conversations, worktrees and persistent terminals, with threads and tools for reviewing changes. A companion iPhone app extends the workflow.
 
-The walkthrough focuses on how the work is organised: switching projects, keeping tasks separate, running terminals and reviewing a diff. Mobile actions are shown only after they have been verified on the device used for the recording.
+The walkthrough shows how the work is organised: switching projects, split terminals, a built-in browser preview, launching Claude Code on a task, reviewing its diff, and pairing the iPhone app to follow the agent from the phone.
 
-Product technologies: Rust daemon, native Swift Mac app and SwiftUI iPhone app. The product is in development; its repository is private.
+Product technologies: Rust daemon, native Swift Mac app and SwiftUI iPhone app. The product is in development and will be released publicly; until then its repository is private, and early read access is available on request.
 
+- [Demo video (75 s)](https://youtu.be/YvYem_iABFg)
 - [laaabs.](https://laaabs.com)
 
 ## Additional work

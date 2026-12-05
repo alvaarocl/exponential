@@ -2,6 +2,7 @@
 
 ## Open2Agents
 
+- Video: https://youtu.be/p_79u4_8HpU
 - Store: https://tienda.open2agents.com
 - Dashboard: https://tienda.open2agents.com/open2agents
 - MCP endpoint: https://tienda.open2agents.com/mcp
@@ -11,15 +12,17 @@ LOMA is a fictional store. Orders are not charged or shipped.
 
 Connect the MCP endpoint in a client that supports HTTP MCP servers. Ask it:
 
-> Find the Carbon Hoodie in size M and prepare a purchase under €90. Show me the product details before confirming.
+> Buy me the Carbon Hoodie in size M for under €90 from https://tienda.open2agents.com.
 
-The flow is `ver_catalogo` → `comprar` → ask the person → `confirmar`. A positive answer creates a demo order and purchase evidence. A negative answer stops it. The dashboard shows the recorded activity and evidence.
+Do not add instructions to ask for confirmation: the purpose of this walkthrough is to show that the store integration requests it. The flow is `ver_catalogo` → `comprar` → ask the person → `confirmar`. A positive answer creates a demo order and purchase evidence. A negative answer stops it. The dashboard shows the recorded activity and evidence.
 
-The integration asks the agent to obtain the person's answer and relay it. This is not independent authentication of the person. The demo uses real core decisions and test signing keys; it is not evidence of adoption by a customer store or verified Web Bot Auth identity.
+The integration asks the agent to obtain the person's answer and relay it. This is not independent authentication of the person. The recorded Grok connector is not identified by operator and is labelled “scraper” by this demo’s classifier; the confirmation flow still runs. This does not demonstrate universal operator identification. The demo uses real core decisions and test signing keys; it is not evidence of adoption by a customer store or verified Web Bot Auth identity.
 
 The free npm installation is the observation path. The demo store's MCP purchase flow is a separate integration; installing the observation plan alone does not reproduce this whole flow.
 
 ## Knode
+
+Video: https://youtu.be/j2bUWb-vmKg
 
 Product and installation information: https://knode.md. Public source: https://github.com/knodemd/knode.
 
@@ -29,10 +32,12 @@ The technical rehearsal uses two real MCP clients. It does not simulate model re
 
 ## haaarness
 
-The walkthrough uses two small local Git projects with fictional data. It covers project switching, separate task worktrees, split persistent terminals, a local preview and change review. The mobile segment is included only after the actual device action has been checked.
+Video: https://youtu.be/YvYem_iABFg
 
-haaarness is still in development and its repository is private. A guided walkthrough is available; this profile does not advertise an unverified public installer.
+The walkthrough uses two small local Git projects with fictional data. It covers project switching, separate task worktrees, split persistent terminals, a local preview, an agent task with its diff review, and pairing the iPhone app (checked on the device used for the recording).
+
+haaarness is still in development and its repository is private until the public release. Early read access to github.com/bylaaabs/haaarness is available on request (send the GitHub usernames), and a guided walkthrough is also available. This profile does not advertise an unverified public installer.
 
 ## Team contributions
 
-These are shared team projects. Álvaro's role is generalist rather than exclusive ownership of a component. At Start Camp, he worked on the Open2Agents demo and pitch.
+These are shared team projects. Álvaro's role is generalist rather than exclusive ownership of a component. On Open2Agents, he works on product definition, target sectors and use cases, understanding what people ask for, how the product works, and the end-to-end technical demo. At Start Camp, he also worked on the demo and pitch.
