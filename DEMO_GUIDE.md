@@ -45,7 +45,7 @@ Or by hand:
 ```sh
 cd knode/core
 cargo build --release -p knode-cli
-sudo install target/release/knode /usr/local/bin/knode
+sudo mkdir -p /usr/local/bin && sudo install target/release/knode /usr/local/bin/knode
 knode init Demo               # creates ~/Knode/Demo.knode as the default space
 knode connect claude-code     # registers Knode as an MCP server in Claude Code
 ```
