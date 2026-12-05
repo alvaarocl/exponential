@@ -8,6 +8,8 @@
 - MCP endpoint: https://tienda.open2agents.com/mcp
 - Agent instructions: https://tienda.open2agents.com/llms.txt
 
+Open2Agents covers more than purchases: it classifies visits (people, crawlers, buying agents and their operators), shows what agents read from a store, and checks how an agent sees it. This walkthrough shows the purchase confirmation flow, the part that can be tried end to end in the demo store.
+
 LOMA is a fictional store. Orders are not charged or shipped.
 
 Connect the MCP endpoint in a client that supports HTTP MCP servers. Ask it:
@@ -28,7 +30,7 @@ Product: https://knode.md. Public source: https://github.com/knodemd/knode.
 
 ### Try it from source (Mac)
 
-There is no packaged release yet, but the public repository builds as is. It needs Rust 1.88 or newer; the CLI build takes about two minutes.
+The first release is not out yet; we are working to ship it as soon as possible. Meanwhile the public repository builds as is. It needs Rust 1.88 or newer; the CLI build takes about two minutes.
 
 The quickest way: clone it and let Claude Code install it.
 
@@ -60,7 +62,7 @@ Video: https://youtu.be/YvYem_iABFg
 
 The walkthrough uses two small local Git projects with fictional data. It covers project switching, separate task worktrees, split persistent terminals, a local preview, an agent task with its diff review, and pairing the iPhone app (checked on the device used for the recording).
 
-haaarness is still in development and its repository is private until the public release. Early read access to github.com/bylaaabs/haaarness is available on request (send the GitHub usernames), and a guided walkthrough is also available. This profile does not advertise an unverified public installer.
+haaarness is about to launch publicly, with a signed Mac app, and may already be out when you read this. Until then its repository is private: early read access to github.com/bylaaabs/haaarness is available on request (send the GitHub usernames), and so is a live walkthrough. Once the release is out, it can be installed and set up together.
 
 ## Team contributions
 

@@ -14,7 +14,9 @@ I am interested in both Launchpad opportunities in Spain and the Fellowship in t
 
 **Team co-founder.** I work across product definition and technical implementation: identifying the sectors and use cases we should focus on, understanding what people ask for, defining how the product works, and building the technical demo that demonstrates the purchase flow end to end. Our team won Start Camp 2026, where I also worked on the demo and pitch.
 
-Open2Agents helps ecommerce stores reduce unintended purchases by shopping agents. In the demonstration store, a normal “buy this” request triggers a confirmation step from the store integration, even without asking the agent to double-check in the prompt. The result is recorded in a verifiable evidence chain. The demo uses fictional products and test keys; no money is charged.
+Open2Agents prepares ecommerce stores for AI shopping agents. It tells people, crawlers and buying agents apart (and which AI company operates each agent), shows which pages and data agents read and what they take away, checks how an agent sees the store (prices, product data, llms.txt, robots.txt), and lets the store ask the person for confirmation before an agent completes a purchase.
+
+The demo video focuses on that last part. In the demonstration store, a normal “buy this” request triggers a confirmation step from the store integration, even without asking the agent to double-check in the prompt. The result is recorded in a verifiable evidence chain. The demo uses fictional products and test keys; no money is charged.
 
 Product technologies: TypeScript, Cloudflare Workers, MCP and signed purchase mandates.
 
@@ -35,7 +37,7 @@ Product technologies: Rust, Swift/SwiftUI, SQLite and MCP.
 
 - [Demo video (40 s)](https://youtu.be/j2bUWb-vmKg)
 - [Product](https://knode.md)
-- [Public source](https://github.com/knodemd/knode), which builds on a Mac: [how to try it](DEMO_GUIDE.md#try-it-from-source-mac)
+- [Public source](https://github.com/knodemd/knode). The first release is not out yet and we are working to ship it as soon as possible; meanwhile it builds on a Mac: [how to try it](DEMO_GUIDE.md#try-it-from-source-mac)
 
 ### haaarness - laaabs.
 
@@ -43,7 +45,7 @@ Product technologies: Rust, Swift/SwiftUI, SQLite and MCP.
 
 The walkthrough shows how the work is organised: switching projects, split terminals, a built-in browser preview, launching Claude Code on a task, reviewing its diff, and pairing the iPhone app to follow the agent from the phone.
 
-Product technologies: Rust daemon, native Swift Mac app and SwiftUI iPhone app. The product is in development and will be released publicly; until then its repository is private, and early read access is available on request.
+Product technologies: Rust daemon, native Swift Mac app and SwiftUI iPhone app. We are about to launch it publicly, with a signed Mac app; it may already be out when you read this. Until then the repository is private: early read access and a live walkthrough are available on request.
 
 - [Demo video (75 s)](https://youtu.be/YvYem_iABFg)
 - [laaabs.](https://laaabs.com)
