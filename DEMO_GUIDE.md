@@ -24,7 +24,31 @@ The free npm installation is the observation path. The demo store's MCP purchase
 
 Video: https://youtu.be/j2bUWb-vmKg
 
-Product and installation information: https://knode.md. Public source: https://github.com/knodemd/knode.
+Product: https://knode.md. Public source: https://github.com/knodemd/knode.
+
+### Try it from source (Mac)
+
+There is no packaged release yet, but the public repository builds as is. It needs Rust 1.88 or newer; the CLI build takes about two minutes.
+
+The quickest way: clone it and let Claude Code install it.
+
+```sh
+git clone --recursive https://github.com/knodemd/knode.git
+cd knode
+claude "Build and install the Knode CLI from this repo, create a space and connect yourself to it."
+```
+
+Or by hand:
+
+```sh
+cd knode/core
+cargo build --release -p knode-cli
+sudo install target/release/knode /usr/local/bin/knode
+knode init Demo               # creates ~/Knode/Demo.knode as the default space
+knode connect claude-code     # registers Knode as an MCP server in Claude Code
+```
+
+Then start a new Claude Code session and ask it to save a decision in Knode; a second session (or Codex, after `knode connect codex`) can find it. The Mac app builds from `mac/` with Xcode (`xcodebuild -scheme Knode build`).
 
 The walkthrough uses a separate space with fictional project notes. One MCP client saves a project decision and another retrieves it. The same note can be opened in the native Mac app, with its links and history.
 

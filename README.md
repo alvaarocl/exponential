@@ -34,8 +34,8 @@ A decision saved through one connection can be retrieved through another, instea
 Product technologies: Rust, Swift/SwiftUI, SQLite and MCP.
 
 - [Demo video (40 s)](https://youtu.be/j2bUWb-vmKg)
-- [Product and installation information](https://knode.md)
-- [Public source](https://github.com/knodemd/knode)
+- [Product](https://knode.md)
+- [Public source](https://github.com/knodemd/knode), which builds on a Mac: [how to try it](DEMO_GUIDE.md#try-it-from-source-mac)
 
 ### haaarness - laaabs.
 
